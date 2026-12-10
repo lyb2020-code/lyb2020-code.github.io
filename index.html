@@ -1,14 +1,112 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>언제였지? (Equipment Layout)</title>
+  <title>설비 레이아웃 및 점검 주기 관리 안내</title>
+  <meta name="description" content="설비 배치도와 점검 주기를 시트별로 관리하고 최대 1000% 확대·축소로 확인할 수 있는 웹 도구 안내 페이지입니다.">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6375803068247420"
        crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      color: #222;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      background-color: #fafafa;
+    }
+    header, section, footer {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      color: #111827;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      color: #1f2937;
+      border-bottom: 1px solid #f0f0f0;
+      padding-bottom: 8px;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      background-color: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .cta-button:hover {
+      background-color: #1d4ed8;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    footer {
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
 </head>
 <body>
-  <h2>언제였지?</h2>
-  <p><a href="/equipment-layout-web/">웹 앱 바로가기</a></p>
+  <header>
+    <h1>설비 레이아웃 및 점검 주기 관리 웹 도구</h1>
+    <p>
+      현장 설비 배치 현황과 점검 이력·주기를 한눈에 파악하고 관리할 수 있도록 구성된 웹 애플리케이션 안내 페이지입니다.
+      별도의 설치 과정 없이 웹 브라우저에서 시트별 레이아웃을 불러와 확인하고, 세부 구간을 확대해 점검 포인트를 살필 수 있습니다.
+    </p>
+    <a class="cta-button" href="/equipment-layout-web/">설비 레이아웃 웹 앱 열기</a>
+  </header>
+
+  <section>
+    <h2>주요 기능 소개</h2>
+    <ul>
+      <li><strong>시트별 화면 전환 및 줌 상태 유지:</strong> 여러 시트로 구성된 설비 배치·점검 데이터를 오갈 때 시트마다 조정해 둔 확대 비율을 유지하여, 다른 시트를 확인한 뒤 돌아와도 작업하던 시점을 다시 찾기 쉽게 돕습니다.</li>
+      <li><strong>최대 1000% 정밀 확대 지원:</strong> 넓은 전체 설비 배치도를 한눈에 보는 것은 물론, 좁은 구간의 설비 명칭이나 세부 배치 위치까지 최대 1000%까지 확대해 선명하게 확인할 수 있습니다.</li>
+      <li><strong>초기 불러오기 시 전체 화면 맞춤:</strong> 새 데이터나 파일을 처음 불러올 때는 전체 캔버스 영역이 화면에 맞춰 표시되어 전체 구성을 먼저 파악하기 좋습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>현장 활용 가이드</h2>
+    <p>
+      정기 점검이나 보전 작업 전에는 전체 레이아웃에서 대상 구역과 주변 설비와의 동선을 먼저 확인한 뒤,
+      필요한 영역을 확대해 세부 위치와 점검 항목을 대조하는 방식으로 활용할 수 있습니다.
+    </p>
+    <p>
+      여러 구역이나 라인이 시트 단위로 나뉘어 있는 경우, 각 시트에서 자주 보는 확대 배율을 맞춰 두면
+      현장 브리핑이나 작업 전 확인 과정에서 화면을 매번 다시 조절하는 번거로움을 줄일 수 있습니다.
+    </p>
+  </section>
+
+  <section>
+    <h2>사용 시 참고 사항</h2>
+    <ul>
+      <li>대형 도면이나 고해상도 이미지를 확대할 때는 사용하는 PC 또는 태블릿의 메모리와 브라우저 성능에 따라 렌더링 속도가 달라질 수 있습니다.</li>
+      <li>중요한 점검 기록이나 변경 사항은 브라우저 화면에만 의존하지 말고 별도의 백업 파일이나 관리 대장과 함께 보관하는 것을 권장합니다.</li>
+      <li>최신 화면이 보이지 않는 경우 브라우저에서 강력 새로고침을 실행해 캐시된 리소스를 갱신해 주세요.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <h2>개인정보 및 문의 안내</h2>
+    <p>
+      본 안내 페이지 및 연결된 웹 도구는 별도의 회원가입 절차 없이 이용 가능하며, 광고 서비스 제공을 위해
+      Google 애드센스 쿠키 및 유사 기술이 사용될 수 있습니다. 관련 문의는 GitHub 저장소(<code>lyb2020-code</code>)를 통해 확인하실 수 있습니다.
+    </p>
+  </footer>
 </body>
 </html>
