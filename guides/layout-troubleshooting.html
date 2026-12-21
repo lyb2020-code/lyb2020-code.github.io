@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>도면 확대·배치 및 오류 대응 가이드 | 호호미호</title>
+  <meta name="description" content="설비 레이아웃 웹 앱의 화면 공백, 캐시 꼬임, 확대·이동 상태 유지 및 공유 링크 점검 방법을 안내합니다." />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6375803068247420" crossorigin="anonymous"></script>
+  <style>
+    :root { --bg:#f6f7f9; --card:#fff; --text:#18202c; --muted:#526071; --line:#dce2e8; --accent:#1d4ed8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    header { background:var(--card); border-bottom:1px solid var(--line); }
+    .nav { max-width:980px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; gap:14px 22px; justify-content:space-between; align-items:center; }
+    .brand { font-weight:700; color:var(--text); text-decoration:none; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; font-size:0.92rem; }
+    .nav-links a { color:var(--muted); text-decoration:none; }
+    .nav-links a:hover { color:var(--accent); }
+    main { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:26px; margin-bottom:20px; }
+    h1 { margin:0 0 10px; font-size:1.65rem; }
+    h2 { margin:0 0 12px; font-size:1.25rem; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    .item { border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:12px; background:#fafbfd; }
+    .item h3 { margin:0 0 6px; font-size:1.05rem; }
+    footer { max-width:980px; margin:0 auto 40px; padding:0 20px; color:var(--muted); font-size:0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="../index.html">설비 레이아웃 가이드</a>
+      <nav class="nav-links">
+        <a href="../index.html">홈</a>
+        <a href="inspection-cycle.html">점검 주기</a>
+        <a href="layout-troubleshooting.html">트러블슈팅</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h1>레이아웃 표시 및 오류 대응 가이드</h1>
+      <p>웹 앱 화면이 정상 출력되지 않거나 시트 전환 시 배율이 초기화될 때 빠르게 점검할 수 있는 항목입니다.</p>
+    </section>
+    <section>
+      <h2>증상별 점검 절차</h2>
+      <div class="item">
+        <h3>1. 배포 직후 빈 화면 또는 구버전 잔존</h3>
+        <p>브라우저 캐시 및 서비스워커 잔여 리소스 때문일 수 있습니다. 강력 새로고침(Ctrl+F5 / Cmd+Shift+R) 또는 시크릿 창에서 재접속한 뒤 하위 경로(<code>/equipment-layout-web/</code>)의 <code>index.html</code> 반영 여부를 확인하세요.</p>
+      </div>
+      <div class="item">
+        <h3>2. 임베드·미리보기 프레임 내 미표시</h3>
+        <p>일부 미리보기 도구나 보안 프레임 정책에서는 하위 경로 로딩이 제한될 수 있습니다. 실제 공유·운영 시에는 독립 탭에서 직접 열리는 URL을 기준으로 동작을 검증하세요.</p>
+      </div>
+      <div class="item">
+        <h3>3. 고배율 확대 시 가독성 저하</h3>
+        <p>원본 도면 해상도가 낮으면 확대 시 경계가 흐려집니다. 먼저 전체 화면 맞춤으로 기준선을 잡은 뒤 작업 구역만 단계적으로 확대하세요.</p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 호호미호 · <a href="../index.html">메인으로 돌아가기</a></footer>
+</body>
+</html>
